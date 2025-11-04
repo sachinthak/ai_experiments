@@ -1,0 +1,17 @@
+langchain-text-splitters
+langchain-community
+langgraph
+langchain-openai
+langchain-core
+beautifulsoup4
+typing-extensions
+langchain-ollama
+scikit-learn
+langchain-anthropic
+scikit-learn 
+bs4 
+pandas 
+pyarrow 
+matplotlib
+langchain-chroma
+fastmcp
